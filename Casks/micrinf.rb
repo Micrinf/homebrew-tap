@@ -8,7 +8,7 @@ cask "micrinf" do
   homepage "https://github.com/Micrinf/micrinf"
 
   depends_on arch: :arm64
-  depends_on macos: ">= :tahoe"
+  depends_on macos: :tahoe
 
   app "Micrinf.app"
   binary "#{appdir}/Micrinf.app/Contents/MacOS/micrinf"
