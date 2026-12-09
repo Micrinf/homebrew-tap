@@ -1,0 +1,22 @@
+cask "micrinf" do
+  version "0.1.0"
+  sha256 "52d9579d8e6fad94f5d23b695f43432f11637cac37a173f5a57d2aa7791da058"
+
+  url "https://github.com/Micrinf/micrinf/releases/download/v#{version}/Micrinf.dmg"
+  name "Micrinf"
+  desc "Run Qwen4-35B-A3B locally on Apple M5 Macs"
+  homepage "https://github.com/Micrinf/micrinf"
+
+  depends_on arch: :arm64
+  depends_on macos: ">= :tahoe"
+
+  app "Micrinf.app"
+  binary "#{appdir}/Micrinf.app/Contents/MacOS/micrinf"
+
+  caveats <<~EOS
+    Micrinf is not signed by Apple. If macOS blocks the first launch, open
+    System Settings > Privacy & Security > Open Anyway.
+
+    The model (about 42 GB) is downloaded on first launch, or with: micrinf download
+  EOS
+end
