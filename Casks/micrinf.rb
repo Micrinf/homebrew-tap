@@ -13,10 +13,14 @@ cask "micrinf" do
   app "Micrinf.app"
   binary "#{appdir}/Micrinf.app/Contents/MacOS/micrinf"
 
-  caveats <<~EOS
-    Micrinf is not signed by Apple. If macOS blocks the first launch, open
-    System Settings > Privacy & Security > Open Anyway.
+  # The app is not signed by Apple: drop the download quarantine so macOS opens it without the
+  # "could not verify" prompt (installing from this tap is the user's choice to trust it).
+  postflight do
+    system_command "/usr/bin/xattr",
+                   args: ["-dr", "com.apple.quarantine", "#{appdir}/Micrinf.app"]
+  end
 
+  caveats <<~EOS
     The model (about 42 GB) is downloaded on first launch, or with: micrinf download
   EOS
 end
