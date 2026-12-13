@@ -1,6 +1,6 @@
 cask "micrinf" do
-  version "0.2.7"
-  sha256 "59638a39ae60740fa6a2e93e3945bbffdc41f8ff09ffc58c068020664bcb7f68"
+  version "0.3.0"
+  sha256 "2439abc06bf7659b1b5101f916134ec8c314e7136eb4d83550b65663736d2634"
 
   url "https://github.com/Micrinf/micrinf/releases/download/v#{version}/Micrinf.dmg"
   name "Micrinf"
@@ -21,6 +21,6 @@ cask "micrinf" do
   end
 
   caveats <<~EOS
-    On first launch Micrinf asks which model to download (the 3.8-bit default is about 42 GB), or: micrinf download
+    On first launch Micrinf asks which model to download (the 3.8-bit default is about 45 GB), or: micrinf download
   EOS
 end
