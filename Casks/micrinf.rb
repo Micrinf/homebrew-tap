@@ -1,6 +1,6 @@
 cask "micrinf" do
-  version "0.3.1"
-  sha256 "417f120b42bd1e05f81ca21db77e570d13f9a3b446fc890e286ace7c4e585e17"
+  version "0.3.2"
+  sha256 "20b762eec734232ef196cf2753cb9511f5b8829e76a419726781012848d1d8a4"
 
   url "https://github.com/Micrinf/micrinf/releases/download/v#{version}/Micrinf.dmg"
   name "Micrinf"
