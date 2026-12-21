@@ -1,10 +1,10 @@
 cask "micrinf" do
-  version "0.5.0"
-  sha256 "113b71c8791f420b6e3ea9b798f2dce175bbd8b8ac5b4c434f6bbf9a40f08350"
+  version "0.6.0"
+  sha256 "d256b73df45527fa02f240987e531d01908a691004b3878088008ff28b9be050"
 
   url "https://github.com/Micrinf/micrinf/releases/download/v#{version}/Micrinf.dmg"
   name "Micrinf"
-  desc "Run Qwen4-35B-A3B locally on Apple M5 Macs"
+  desc "Run Qwen4-35B-A3B and Muse Glimmer locally on Apple M5 Macs"
   homepage "https://github.com/Micrinf/micrinf"
 
   depends_on arch: :arm64
